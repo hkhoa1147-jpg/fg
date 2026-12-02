@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 38 - Trang chủ Tổng hợp Bài thực hành</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f1f5f9;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      color: #fff;
+      padding: 36px 16px;
+      text-align: center;
+    }
+
+    .student-card {
+      max-width: 740px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 12px;
+      padding: 22px;
+    }
+
+    .student-card h1 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    .student-info {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 16px;
+    }
+
+    .student-info span {
+      background: rgba(255, 255, 255, 0.16);
+      padding: 6px 18px;
+      border-radius: 20px;
+    }
+
+    .container {
+      max-width: 1060px;
+      margin: 28px auto;
+      padding: 0 16px;
+    }
+
+    /* Khối liên kết nổi bật sang Bài 39 & Bài 37 */
+    .main-project-banner {
+      background: #ffffff;
+      border-left: 5px solid #0d6efd;
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-bottom: 28px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .banner-links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-link {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      transition: background 0.2s;
+    }
+
+    .btn-primary {
+      background: #0d6efd;
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: #0b5ed7;
+    }
+
+    .btn-admin {
+      background: #16a34a;
+      color: #fff;
+    }
+
+    .btn-admin:hover {
+      background: #15803d;
+    }
+
+    .btn-outline {
+      background: #eff6ff;
+      color: #0d6efd;
+      border: 1px solid #bfdbfe;
+    }
+
+    .btn-outline:hover {
+      background: #dbeafe;
+    }
+
+    .section-title {
+      font-size: 19px;
+      color: #0f172a;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #cbd5e1;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    .menu-item {
+      display: block;
+      background: #fff;
+      padding: 16px;
+      border-radius: 10px;
+      text-decoration: none;
+      color: inherit;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+      transition: transform 0.15s, border-color 0.2s;
+    }
+
+    .menu-item:hover {
+      transform: translateY(-3px);
+      border-color: #0d6efd;
+    }
+
+    .menu-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+
+    .badge-t {
+      background: #dbeafe;
+      color: #1d4ed8;
+    }
+
+    .badge-k {
+      background: #dcfce7;
+      color: #15803d;
+    }
+
+    .menu-item h3 {
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    .menu-item p {
+      font-size: 13px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="student-card">
+      <h1>TRANG CHỦ BÀI TẬP 38 - TỔNG HỢP KẾT QUẢ THỰC HÀNH</h1>
+      <div class="student-info">
+        <!-- SỬA HỌ TÊN VÀ MÃ SINH VIÊN CỦA BẠN TẠI ĐÂY -->
+        <span><strong>Họ và tên:</strong> Nguyễn Văn A</span>
+        <span><strong>Mã SV:</strong> 22123456</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Menu trỏ trực tiếp sang Bài 39 (Giao diện 1 & 2) và Bài 37 -->
+    <section class="main-project-banner">
+      <div>
+        <h2>Liên kết Bài 39 (ClinicCare) & Bài 37</h2>
+        <p style="color: #64748b; font-size: 14px;">Truy cập trực tiếp hệ thống Đặt lịch Khám bệnh & Tra cứu hoặc kết quả Bài 37.</p>
+      </div>
+      <div class="banner-links">
+        <a href="index.html" class="btn-link btn-primary">Bài 39: Giao diện 1 (Đặt lịch)</a>
+        <a href="index.html#admin-portal" class="btn-link btn-admin">Bài 39: Giao diện 2 (Tra cứu)</a>
+        <a href="bt37.html" class="btn-link btn-outline">Kết quả Bài 37</a>
+      </div>
+    </section>
+
+    <!-- Menu kết quả 4 bài tập T4 - T8 -->
+    <h2 class="section-title">Kết quả Bài tập T4 – T8</h2>
+    <nav class="menu-grid">
+      <a href="T4.html" class="menu-item">
+        <span class="menu-badge badge-t">Bài T4</span>
+        <h3>Chuyển đổi Sáng / Tối</h3>
+        <p>Sử dụng classList.toggle() trên thẻ &lt;body&gt;.</p>
+      </a>
+
+      <a href="T5.html" class="menu-item">
+        <span class="menu-badge badge-t">Bài T5</span>
+        <h3>Đếm ngược 10 giây</h3>
+        <p>Sử dụng setInterval() và clearInterval().</p>
+      </a>
+
+      <a href="T6.html" class="menu-item">
+        <span class="menu-badge badge-t">Bài T6</span>
+        <h3>Kiểm tra Số Chẵn / Lẻ</h3>
+        <p>Kiểm tra số nguyên nhập từ ô input.</p>
+      </a>
+
+      <a href="T7.html" class="menu-item">
+        <span class="menu-badge badge-t">Bài T7</span>
+        <h3>Tính tổng mảng số</h3>
+        <p>Tính tổng các phần tử trong mảng [1, 5, 10, 2].</p>
+      </a>
+
+      <a href="T8.html" class="menu-item">
+        <span class="menu-badge badge-t">Bài T8</span>
+        <h3>Tra cứu bảng cửu chương</h3>
+        <p>Nhập một số và hiển thị bảng cửu chương.</p>
+      </a>
+    </nav>
+
+    <!-- Menu kết quả 4 bài tập K4 - K8 -->
+    <h2 class="section-title">Kết quả Bài tập K4 – K8</h2>
+    <nav class="menu-grid">
+      <a href="K4.html" class="menu-item">
+        <span class="menu-badge badge-k">Bài K4</span>
+        <h3>Phân trang danh sách 50 mục</h3>
+        <p>Hiển thị 10 mục mỗi trang kèm nút phân trang.</p>
+      </a>
+
+      <a href="K5.html" class="menu-item">
+        <span class="menu-badge badge-k">Bài K5</span>
+        <h3>Kéo thả phần tử DIV</h3>
+        <p>Sử dụng mousedown, mousemove, mouseup.</p>
+      </a>
+
+      <a href="K6.html" class="menu-item">
+        <span class="menu-badge badge-k">Bài K6</span>
+        <h3>Di chuyển khối bằng phím mũi tên</h3>
+        <p>Lắng nghe keydown ArrowUp / ArrowDown.</p>
+      </a>
+
+      <a href="K7.html" class="menu-item">
+        <span class="menu-badge badge-k">Bài K7</span>
+        <h3>Hiệu ứng Parallax Scrolling</h3>
+        <p>Thay đổi tốc độ cuộn ảnh nền theo scrollY.</p>
+      </a>
+
+      <a href="K8.html" class="menu-item">
+        <span class="menu-badge badge-k">Bài K8</span>
+        <h3>Tính chỉ số BMI</h3>
+        <p>Tính BMI và phân loại theo cân nặng, chiều cao.</p>
+      </a>
+    </nav>
+
+  </main>
+
+</body>
+</html>
